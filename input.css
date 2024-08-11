@@ -2,3 +2,12 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+    .bg-image {
+        background-image: url(https://placehold.co/800?text=Tawahudi+Hero+Image);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
