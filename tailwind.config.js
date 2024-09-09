@@ -2,8 +2,12 @@
 module.exports = {
   content: ["./**/*.html"],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        background: "#FFF9E9",
+        foreground: "#1E1F24",
+      },
+    },
   },
   plugins: [],
-}
-
+};
