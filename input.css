@@ -5,7 +5,7 @@
 
 @layer base {
     .hero-bg-image {
-        background-image: url(https://placehold.co/800?text=Tawahudi+Hero+Image);
+        background-image: url(./imgs/children-playing.jpg);
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
