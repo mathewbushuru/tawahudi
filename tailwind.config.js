@@ -5,6 +5,7 @@ module.exports = {
     extend: {
       colors: {
         background: "#FFF9E9",
+        backgroundDark: "#FFE6B4",
         foreground: "#1E1F24",
         primary: "#FFAB01",
         primaryDark: "#A76700",
